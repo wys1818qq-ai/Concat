@@ -26,7 +26,7 @@ fn main() {
     let decode = Command::new("sh")
         .arg("-c")
         .arg(format!(
-            "base64 -d '{}' | gunzip > '{}'",
+            "base64 -d < '{}' | gunzip > '{}'",
             packed.display(),
             patch.display()
         ))
